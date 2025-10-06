@@ -15,7 +15,7 @@ void loop() {
 if(Serial1.available()){
 //读取数据
 char key=Serial1.read();
-Serial1.println(key);
+Serial.println(key);
 //根据读取数据转动相应角度
 switch(key){
   case '0':
